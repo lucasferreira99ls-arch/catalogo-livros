@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo de Livros</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>📚 Catálogo de Livros</h1>
+    <p>Busque e filtre por gênero ou nota</p>
+  </header>
+
+  <main class="container">
+    <section class="filtros">
+      <input type="text" id="busca" placeholder="Buscar por título ou autor...">
+      <select id="filtroGenero">
+        <option value="">Todos os gêneros</option>
+      </select>
+      <select id="filtroNota">
+        <option value="0">Qualquer nota</option>
+        <option value="3">3+ estrelas</option>
+        <option value="4">4+ estrelas</option>
+        <option value="5">5 estrelas</option>
+      </select>
+    </section>
+
+    <p id="contador" class="contador"></p>
+
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <footer>
+    <p>Feito por Lucas Ferreira · <a href="https://github.com/lucasferreira99ls-arch" target="_blank">GitHub</a></p>
+  </footer>
+
+  <script src="livros.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
